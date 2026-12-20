@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>AI Finance Radar — alerty rynkowe 24/7</title>
+  <meta name="description" content="AI Finance Radar: autonomiczny monitoring Bitcoina i S&P 500 z analizą przyczyn ruchów cen przez AI." />
+  <meta name="theme-color" content="#07090d" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='none' stroke='%2300e08a' stroke-width='2'/><circle cx='16' cy='16' r='8' fill='none' stroke='%2300e08a' stroke-opacity='.5' stroke-width='2'/><path d='M16 16 L27 9' stroke='%2300e08a' stroke-width='2.5' stroke-linecap='round'/><circle cx='16' cy='16' r='2.5' fill='%2300e08a'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="radar-logo" aria-hidden="true"><span class="sweep"></span></div>
+      <div>
+        <h1>AI&nbsp;Finance&nbsp;Radar</h1>
+        <p class="tagline">Autonomiczny monitoring rynku · analiza AI 24/7</p>
+      </div>
+    </div>
+    <div class="status" id="status" data-state="loading">
+      <span class="dot"></span>
+      <div class="status-text">
+        <strong id="status-label">Łączenie…</strong>
+        <span id="last-scan">Ostatni skan: —</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="tickers" aria-label="Notowania na żywo">
+      <article class="ticker" id="tile-BTC" data-asset="BTC">
+        <div class="ticker-head">
+          <div class="asset-id"><span class="asset-icon btc">₿</span><div><h2>Bitcoin</h2><span class="sym">BTC / USD</span></div></div>
+          <span class="live-badge" title="Odświeżane na żywo z CoinGecko"><i></i>LIVE</span>
+        </div>
+        <div class="price" data-field="price">—</div>
+        <div class="changes">
+          <div><span class="lbl">1h</span><span class="chg" data-field="change_1h">—</span></div>
+          <div><span class="lbl">24h</span><span class="chg" data-field="change_24h">—</span></div>
+          <div><span class="lbl">Próg alertu</span><span class="thr">±1.5%</span></div>
+        </div>
+        <svg class="spark" data-field="spark" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="ticker-foot" data-field="updated">—</div>
+      </article>
+
+      <article class="ticker" id="tile-SPX" data-asset="SPX">
+        <div class="ticker-head">
+          <div class="asset-id"><span class="asset-icon spx">S&amp;P</span><div><h2>S&amp;P 500</h2><span class="sym">^GSPC · USD</span></div></div>
+          <span class="market-badge" data-field="market">—</span>
+        </div>
+        <div class="price" data-field="price">—</div>
+        <div class="changes">
+          <div><span class="lbl">1h</span><span class="chg" data-field="change_1h">—</span></div>
+          <div><span class="lbl">Sesja</span><span class="chg" data-field="change_24h">—</span></div>
+          <div><span class="lbl">Próg alertu</span><span class="thr">±0.8%</span></div>
+        </div>
+        <svg class="spark" data-field="spark" viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="ticker-foot" data-field="updated">—</div>
+      </article>
+
+      <article class="ticker stats">
+        <div class="ticker-head"><h2>Radar</h2><span class="sym">co 15 min · GitHub Actions</span></div>
+        <dl class="stat-grid">
+          <div><dt>Alerty (24h)</dt><dd id="stat-24h">—</dd></div>
+          <div><dt>Alerty łącznie</dt><dd id="stat-total">—</dd></div>
+          <div><dt>Następny skan</dt><dd id="stat-next">—</dd></div>
+          <div><dt>Model AI</dt><dd class="mono">Claude Sonnet 4.6</dd></div>
+        </dl>
+      </article>
+    </section>
+
+    <section class="feed" aria-labelledby="feed-title">
+      <div class="feed-head">
+        <h2 id="feed-title">Strumień alertów rynkowych</h2>
+        <div class="filters" role="tablist" aria-label="Filtr aktywów">
+          <button role="tab" class="filter active" data-filter="ALL" aria-selected="true">Wszystkie <span class="count" data-count="ALL">0</span></button>
+          <button role="tab" class="filter" data-filter="BTC" aria-selected="false">Bitcoin <span class="count" data-count="BTC">0</span></button>
+          <button role="tab" class="filter" data-filter="SPX" aria-selected="false">S&amp;P 500 <span class="count" data-count="SPX">0</span></button>
+        </div>
+      </div>
+      <div id="news" class="news-list" aria-live="polite">
+        <div class="skeleton"></div><div class="skeleton"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dane: CoinGecko, Yahoo Finance · Analiza: Anthropic Claude z wyszukiwaniem w sieci.</p>
+    <p class="disclaimer">Treści generowane automatycznie przez AI mają charakter informacyjny i nie stanowią porady inwestycyjnej.</p>
+  </footer>
+
+  <template id="news-template">
+    <article class="news-card">
+      <div class="news-meta">
+        <span class="pill asset"></span>
+        <span class="pill move"></span>
+        <time></time>
+        <span class="pill forced" hidden>TEST</span>
+      </div>
+      <h3 class="news-title"></h3>
+      <p class="news-summary"></p>
+      <div class="news-impact"><h4>Wpływ na rynek</h4><p></p></div>
+      <ul class="factors"></ul>
+      <div class="news-foot">
+        <span class="news-price"></span>
+        <div class="sources"></div>
+      </div>
+    </article>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

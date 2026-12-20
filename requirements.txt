@@ -1,0 +1,4 @@
+anthropic>=0.70
+requests>=2.31
+yfinance>=0.2.50
+pandas>=2.0
