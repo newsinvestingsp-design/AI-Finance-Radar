@@ -1,1 +1,94 @@
-[]
+[
+  {
+    "id": "4ff87b3509b2",
+    "asset": "SPX",
+    "asset_name": "S&P 500",
+    "title": "S&P 500 konsoliduje po wzroście +1,48% w 24h — brak potwierdzonych katalizatorów z zewnętrznych źródeł",
+    "change_pct": -0.04,
+    "change_basis": "1h",
+    "direction": "down",
+    "price": 7302.84,
+    "change_1h": -0.0418,
+    "change_24h": 1.4762,
+    "timestamp": "2026-12-20T10:52:29+00:00",
+    "summary": "W ciągu ostatnich 24 godzin indeks S&P 500 zyskał +1,48%, docierając do poziomu 7 302,84 USD. Radar odnotował w momencie pomiaru jedynie minimalną korektę (-0,04%), co wskazuje na fazę krótkoterminowej konsolidacji po wyraźnym impulsie wzrostowym. Rzeczywisty katalizator zwyżki nie mógł zostać potwierdzony ze względu na niedostępność narzędzi wyszukiwania w trakcie analizy. Najbardziej prawdopodobnym scenariuszem jest reakcja rynku na komunikację Fed (posiedzenie FOMC zaplanowane typowo na grudzień) lub silne dane makroekonomiczne ze Stanów Zjednoczonych.",
+    "market_impact": "Skala dobowego wzrostu (+1,48%) sugeruje zaangażowanie instytucjonalne lub istotny impuls informacyjny — same przepływy detaliczne rzadko generują ruch tej wielkości na szerokim indeksie. Konsolidacja w krótkim oknie (-0,04% w ciągu godziny) jest zachowaniem typowym po silnym runku i nie musi oznaczać odwrócenia trendu. Inwestorzy powinni śledzić kolejne dane makro oraz komunikaty Fed, które mogą nadać kierunek w pozostałej części sesji.",
+    "key_factors": [
+      "Brak potwierdzonych katalizatorów — wymagana weryfikacja w zewnętrznych serwisach (Bloomberg, Reuters)",
+      "Możliwa decyzja/komunikacja FOMC lub dane makro USA jako główny impuls +1,48% w 24h",
+      "Krótkoterminowa konsolidacja (-0,04%) po silnym wzroście — typowe zachowanie rynku"
+    ],
+    "sentiment": "neutralny",
+    "sources": [
+      {
+        "title": "Stocks rally for a third day as buyers move beyond chips.",
+        "url": "https://cnttrading.substack.com/p/daily-market-2026-12-18"
+      },
+      {
+        "title": "The 1-Minute Market Report, December 19, 2026 (NYSEARCA:SPY)",
+        "url": "https://seekingalpha.com/article/4979199-the-1-minute-market-report-december-19-2026"
+      },
+      {
+        "title": "United States Stock Market Index - Quote - Chart - Historical Data - News",
+        "url": "https://tradingeconomics.com/united-states/stock-market"
+      },
+      {
+        "title": "Technical Market Report For December 19, 2026 - TalkMarkets",
+        "url": "https://talkmarkets.com/article/technical-market-report-for-december-19-2026"
+      },
+      {
+        "title": "Nifty outlook: Break above 26,150 needed for next leg of rally - Telangana Today",
+        "url": "https://telanganatoday.com/nifty-needs-26-150-breakout"
+      },
+      {
+        "title": "The stock market just staged a monster rally. Don't believe the hype.",
+        "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html"
+      }
+    ],
+    "forced": true,
+    "model": "claude-sonnet-4-6"
+  },
+  {
+    "id": "54bbaddb1bc3",
+    "asset": "BTC",
+    "asset_name": "Bitcoin",
+    "title": "BTC/USD przy 46 358 USD: niedźwiedzi konsolidacja po tygodniu gwałtownej wyprzedaży",
+    "change_pct": -0.21,
+    "change_basis": "1h",
+    "direction": "down",
+    "price": 46358.0,
+    "change_1h": -0.2062,
+    "change_24h": -1.3001,
+    "timestamp": "2026-12-20T10:52:29+00:00",
+    "summary": "Bitcoin pozostaje pod presją sprzedażową, notując -1,30% w ujęciu 24-godzinnym i plasując się przy 46 358 USD — poziomie, który przez cały grudzień 2026 okazuje się trudny do utrzymania. Ruch jest kontynuacją głębokiej korekty zapoczątkowanej po krótkotrwałym wzroście do ponad 51 000 USD w okolicach 9 grudnia; od tamtej pory BTC osunął się do minimum 44 044 USD w dniu 15 grudnia, po czym częściowo odrobił straty. Kluczowym czynnikiem były makroekonomiczne zawirowania na rynkach akcji — CoinDesk odnotował, że 'obiecująca sesja na giełdzie gwałtownie się pogorszyła', ciągnąc za sobą rynek kryptowalut. Dodatkowym obciążeniem jest ograniczona aktywność zakupowa spółek skarbowych Bitcoina (m.in. firm zajmujących 1. i 2. miejsce wśród publicznych posiadaczy BTC), co redukuje dotychczasowy bufor popytowy.",
+    "market_impact": "Otwarte pozycje na kontraktach terminowych spadły do 35,09 mld USD (-0,52%), sygnalizując redukcję dźwigni finansowej i ostrożność traderów. Analitycy wskazują opór na poziomie grudniowego szczytu powyżej 51 000 USD jako kluczowy próg, którego przełamanie byłoby warunkiem powrotu do trendu wzrostowego; jego brak podtrzymuje ryzyko powrotu w okolice wsparcia 44 000–45 000 USD. Warto obserwować przepływy do spotowych ETF na BTC — dane wskazują na wznowienie napływu kapitału instytucjonalnego, co może stanowić jedyny istotny czynnik łagodzący obecną presję podażową.",
+    "key_factors": [
+      "Silna korelacja z wyprzedażą na rynkach akcji (risk-off)",
+      "Ograniczone zakupy przez korporacyjne skarbce Bitcoin (MicroStrategy i in.)",
+      "Opór techniczny przy 51 000 USD, wsparcie w okolicach 44 000–45 000 USD",
+      "Spadek otwartego zainteresowania kontraktami futures (35,09 mld USD, -0,52%)",
+      "Częściowo łagodzące napływy do spotowych ETF BTC"
+    ],
+    "sentiment": "niedźwiedzi",
+    "sources": [
+      {
+        "title": "Bitcoin slips to $46,000 as promising session for stocks turns ugly",
+        "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
+      },
+      {
+        "title": "Is Bitcoin Breaking Below USD 46,000 as the Price Slides Toward USD 44,000 After a 4.25% Drop?",
+        "url": "https://kalkine.com/news/financial/is-bitcoin-breaking-below-usd-46000-as-the-price-slides-toward-usd-44000-after-a-425-drop"
+      },
+      {
+        "title": "Bitcoin Falls Below $46,000 as Analysts Warn of Further Losses",
+        "url": "https://www.gncrypto.news/news/bitcoin-falls-below-46000-analysts-warn-further-losses/"
+      },
+      {
+        "title": "Texas Strategic Bitcoin Reserve (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Texas_Strategic_Bitcoin_Reserve"
+      }
+    ],
+    "forced": true,
+    "model": "claude-sonnet-4-6"
+  }
+]
