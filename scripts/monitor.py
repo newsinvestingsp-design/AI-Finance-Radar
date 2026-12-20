@@ -206,14 +206,34 @@ def collect_search_sources(content) -> list[dict]:
     return out
 
 
+def get_api_key() -> str:
+    """Zwraca ANTHROPIC_API_KEY bez białych znaków (np. wklejonego znaku nowej linii)."""
+    return (os.environ.get("ANTHROPIC_API_KEY") or "").strip()
+
+
+def log_api_key_status() -> None:
+    raw = os.environ.get("ANTHROPIC_API_KEY")
+    api_key = get_api_key()
+    if raw is None:
+        log.warning("ANTHROPIC_API_KEY: zmienna NIE istnieje w środowisku (len=0).")
+    elif not api_key:
+        log.warning("ANTHROPIC_API_KEY: zmienna istnieje, ale jest pusta (len(raw)=%d, len(api_key)=0).", len(raw))
+    else:
+        log.info("ANTHROPIC_API_KEY: wykryto klucz, len(api_key)=%d, prefiks=%s",
+                 len(api_key), api_key[:7] + "…")
+        if len(raw) != len(api_key):
+            log.warning("ANTHROPIC_API_KEY zawierał białe znaki na początku/końcu (len(raw)=%d) - usunięto je.", len(raw))
+
+
 def ask_claude(asset_key: str, data: dict, move_pct: float, prev_price: float | None) -> dict | None:
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        log.warning("Brak ANTHROPIC_API_KEY - pomijam generowanie artykułu.")
+    api_key = get_api_key()
+    if not api_key:
+        log.warning("Brak ANTHROPIC_API_KEY (len=0) - pomijam generowanie artykułu.")
         return None
 
     import anthropic
 
-    client = anthropic.Anthropic()
+    client = anthropic.Anthropic(api_key=api_key)
     messages = [{"role": "user", "content": build_user_prompt(asset_key, data, move_pct, prev_price)}]
     tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 6}]
 
@@ -281,6 +301,8 @@ def main() -> int:
         unknown = forced - set(ASSETS)
         if unknown:
             parser.error(f"nieznane aktywa: {', '.join(sorted(unknown))}")
+
+    log_api_key_status()
 
     prices = load_json(PRICES_FILE, {})
     prices.setdefault("assets", {})

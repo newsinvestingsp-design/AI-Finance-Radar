@@ -39,6 +39,11 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FORCE: ${{ github.event.inputs.force }}
         run: |
+          echo "Zdarzenie: ${{ github.event_name }}, gałąź: ${GITHUB_REF_NAME}"
+          echo "Długość ANTHROPIC_API_KEY w kroku: ${#ANTHROPIC_API_KEY}"
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::warning::Sekret ANTHROPIC_API_KEY jest pusty w tym uruchomieniu. Sprawdź Settings -> Secrets and variables -> Actions -> Repository secrets."
+          fi
           case "$FORCE" in
             "")      python scripts/monitor.py ;;
             all|ALL) python scripts/monitor.py --force ;;
