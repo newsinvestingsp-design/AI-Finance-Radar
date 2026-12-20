@@ -36,7 +36,8 @@ jobs:
 
       - name: Run monitor
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Akceptuje też sekret zapisany z literówką (ANTHROPHIC_API_KEY)
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY || secrets.ANTHROPHIC_API_KEY }}
           FORCE: ${{ github.event.inputs.force }}
         run: |
           echo "Zdarzenie: ${{ github.event_name }}, gałąź: ${GITHUB_REF_NAME}"
