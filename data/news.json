@@ -1,5 +1,50 @@
 [
   {
+    "id": "beaa53410a7d",
+    "asset": "BTC",
+    "asset_name": "Bitcoin",
+    "title": "BTC/USD spada do 46 312 USD – odpływ z ETF, jastrzębie Fed i likwidacje lewarowanych pozycji",
+    "change_pct": -1.86,
+    "change_basis": "poprzedni odczyt",
+    "direction": "down",
+    "price": 46312.0,
+    "change_1h": 1.3277,
+    "change_24h": -1.9126,
+    "timestamp": "2026-12-20T14:33:16+00:00",
+    "summary": "Bitcoin kontynuuje ruch w dół, notując -1,91% w ciągu doby i zbliżając się do okolic 46 300 USD. Głównym katalizatorem pozostają utrzymujące się odpływy z amerykańskich spotowych ETF na BTC – w samym grudniu 2025 r. skumulowane umorzenia przekroczyły 1,1 mld USD netto, a IBIT BlackRocka odpowiadał za blisko -473,8 mln USD; tendencja ta nie wykazuje oznak trwałego odwrócenia. Jastrzębi przekaz Rezerwy Federalnej – rynek wycenia wolniejszą ścieżkę cięć stóp – wywindował rentowności obligacji i osłabił apetyt na ryzyko, co bezpośrednio uderza w aktywa spekulacyjne takie jak Bitcoin. Dodatkowym czynnikiem pogłębiającym korektę były zautomatyzowane likwidacje pozycji lewarowanych, wywołane m.in. problemami z syntetycznymi stablecoinami (USDe), a wskaźnik Fear & Greed Index w poprzednim epizodzie wyprzedaży osiągał poziom 23 (ekstremalny strach).",
+    "market_impact": "Odbicie o +1,33% w ujęciu godzinnym sugeruje taktyczne wsparcie w strefie 46 000–46 500 USD, jednak dominujące przepływy kapitału wskazują na przewagę strony podażowej – instytucje realizują zyski lub ograniczają ekspozycję przed końcem roku. Kluczowe do obserwacji będą dzienne dane o przepływach ETF (zwłaszcza IBIT, FBTC, ARKB) oraz kolejne wypowiedzi przedstawicieli Fed; przełamanie wsparcia w okolicach 45 000 USD otworzyłoby drogę do testowania poziomów 42 000–43 000 USD.",
+    "key_factors": [
+      "Odpływy netto z US spot-BTC ETF – ponad 1,1 mld USD w grudniu (IBIT BlackRocka liderem wyprzedaży)",
+      "Jastrzębia Rezerwa Federalna – ograniczona liczba cięć stóp wzmacnia dolara i osłabia aktywa ryzykowne",
+      "Zautomatyzowane likwidacje lewarowanych pozycji i problemy syntetycznych stablecoinów (USDe) nasilające presję sprzedaży"
+    ],
+    "sentiment": "niedźwiedzi",
+    "sources": [
+      {
+        "title": "Bitcoin (BTC) Crash Deep Dive: Unpacking the December 2025 Market Meltdown",
+        "url": "https://www.mexc.com/en-GB/crypto-pulse/article/bitcoin-btc-crash-deep-dive-51088"
+      },
+      {
+        "title": "Bitcoin, Ethereum ETFs Face December Pullback With $1.13B in Outflows",
+        "url": "https://www.investing.com/analysis/bitcoin-ethereum-etfs-face-december-pullback-with-113b-in-outflows-200672333"
+      },
+      {
+        "title": "Bitcoin ETF Flows December 2025: $1.1B Net Outflow · TFTC",
+        "url": "https://www.tftc.io/bitcoin-etf-flows/december-2025"
+      },
+      {
+        "title": "Bitcoin ETF 'record outflows' are deceptive as crypto products absorbed $46.7B in 2025",
+        "url": "https://cryptoslate.com/bitcoin-etf-record-outflows-are-deceptive-as-crypto-products-absorbed-46-7-billion-in-2025/"
+      },
+      {
+        "title": "Bitcoin's December Descent: A New Kind of Crypto Correction Amidst Macroeconomic Storm",
+        "url": "https://markets.financialcontent.com/stocks/article/marketminute-2025-12-4-bitcoins-december-descent-a-new-kind-of-crypto-correction-amidst-macroeconomic-storm"
+      }
+    ],
+    "forced": false,
+    "model": "claude-sonnet-4-6"
+  },
+  {
     "id": "4ff87b3509b2",
     "asset": "SPX",
     "asset_name": "S&P 500",
