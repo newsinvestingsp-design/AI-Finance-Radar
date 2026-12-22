@@ -1,5 +1,42 @@
 [
   {
+    "id": "379a5910b650",
+    "asset": "BTC",
+    "asset_name": "Bitcoin",
+    "title": "BTC/USD spada do ~44 773 USD – obawy kwantowe i oczekiwanie na dane PCE ciążą kryptowalutom",
+    "change_pct": -1.6,
+    "change_basis": "poprzedni odczyt",
+    "direction": "down",
+    "price": 44773.0,
+    "change_1h": -1.8152,
+    "change_24h": -1.9813,
+    "timestamp": "2026-12-22T06:13:46+00:00",
+    "summary": "Bitcoin kontynuuje korektę zapoczątkowaną kilka tygodni temu, tracąc blisko 2% w ciągu 24 godzin i schodząc do okolic 44 773 USD. Głównym czynnikiem fundamentalnym pozostają rosnące obawy dotyczące zagrożenia ze strony komputerów kwantowych – przyspieszony postęp w dziedzinie AI skłonił część inwestorów do kwestionowania długoterminowego bezpieczeństwa kryptograficznego Bitcoina, wywołując to, co analitycy opisują jako 'kryzys zaufania'. Równolegle rynek wstrzymuje się przed publikacją danych PCE (wskaźnik inflacji preferowany przez Fed), co zwiększa awersję do ryzykownych aktywów i sprzyja odpływowi kapitału z kryptowalut. Odpływy z funduszy ETF na BTC oraz techniczne wybicia poniżej kluczowych poziomów wsparcia wzmacniają presję sprzedażową.",
+    "market_impact": "Utrzymanie ceny poniżej strefy 45 000–45 500 USD pogłębia negatywny obraz techniczny i otwiera drogę do testowania wsparcia w rejonie 43 000–41 000 USD, gdzie skupiały się wcześniejsze zlecenia. Inwestorzy powinni śledzić odczyty PCE oraz ewentualne komunikaty Fed – wyższe od oczekiwań dane inflacyjne mogłyby dodatkowo wzmocnić narrację 'wyżej na dłużej' i przełożyć się na dalsze odpływy z ryzykownych aktywów, w tym kryptowalut.",
+    "key_factors": [
+      "Obawy kwantowe – postęp AI przyspiesza ryzyko złamania kryptografii Bitcoina",
+      "Oczekiwanie na dane PCE – niepewność makroekonomiczna i awersja do ryzyka",
+      "Odpływy z funduszy ETF na BTC oraz rosnące rentowności obligacji skarbowych USA"
+    ],
+    "sentiment": "niedźwiedzi",
+    "sources": [
+      {
+        "title": "Bitcoin Price Prediction: Will Quantum Fears Push BTC Below $40K by Year-End 2026?",
+        "url": "https://coingape.com/markets/bitcoin-price-prediction-will-quantum-fears-push-btc-below-40k-by-year-end-2026/"
+      },
+      {
+        "title": "Bitcoin slips below $47,000 as quantum computing risk lingers",
+        "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-plunges-below-43000-as-quantum-computing-fears-mount-235705075.html"
+      },
+      {
+        "title": "Why Is Bitcoin Price Dropping Today? 6 Main Factors",
+        "url": "https://www.bitkub.com/en/blog/why-is-bitcoin-price-dropping-today-6-key-reasons-lX5Tpl6kF0I7ANzFNv1bGA"
+      }
+    ],
+    "forced": false,
+    "model": "claude-sonnet-4-6"
+  },
+  {
     "id": "beaa53410a7d",
     "asset": "BTC",
     "asset_name": "Bitcoin",
