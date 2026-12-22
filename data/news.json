@@ -1,5 +1,50 @@
 [
   {
+    "id": "81cd4f90002b",
+    "asset": "BTC",
+    "asset_name": "Bitcoin",
+    "title": "BTC/USD +3,89%: Wieczorny short squeeze na Bitcoin wypycha kurs do $47 270",
+    "change_pct": 3.89,
+    "change_basis": "poprzedni odczyt",
+    "direction": "up",
+    "price": 47270.0,
+    "change_1h": 3.3034,
+    "change_24h": 5.3782,
+    "timestamp": "2026-12-22T21:10:08+00:00",
+    "summary": "Gwałtowny wzrost Bitcoina do poziomu $47 270 w godzinach wieczornych 22 grudnia 2026 r. był napędzany przede wszystkim mechanicznym krótkim wyciskiem (short squeeze) na rynku instrumentów pochodnych. Dane Coinglass wskazują na łączne likwidacje w kryptowalutach sięgające $268 mln, z czego znacząca część dotyczyła przymusowego zamykania krótkich pozycji, co generowało kaskadowe zlecenia kupna. Dodatkowym katalizatorem było zakończenie sześciodniowej serii odpływów z amerykańskich spotowych ETF-ów na Bitcoin, co przełożyło się na chwilowy impuls popytowy po stronie instytucjonalnej. Cienka, świąteczna płynność rynkowa istotnie spotęgowała amplitudę ruchu – na co wskazywali analitycy Wintermute, ostrzegając jednocześnie, że przy braku realnego przepływu kapitału spot poziom $47 000 może nie zostać utrzymany.",
+    "market_impact": "Analitycy KuCoin i Wintermute zgodnie podkreślają, że odbicie do $47 000 było zdominowane przez pokrywanie krótkich pozycji, a nie przez potwierdzoną akumulację – przy stosunku wolumenu futures do spot wynoszącym 14:1 ruch ma charakter techniczny, nie fundamentalny. Kluczowym testem będzie odczyt PCE (inflacja bazowa PCE) publikowany 23 grudnia: zaskoczenie w górę może wzmocnić jastrzębie oczekiwania wobec Fed i ponownie zepchnąć BTC poniżej $45 000 – poziomu, który Wintermute wskazuje jako krytyczny dla utrzymania krótkoterminowej struktury rynku. Inwestorzy powinni monitorować przepływy ETF w dniach poświątecznych oraz zachowanie otwartego interesu (OI) na poziomie $35,6 mld, który pozostaje wrażliwy na kolejne kaskady likwidacji.",
+    "key_factors": [
+      "Short squeeze: ~$268 mln likwidacji na rynku kryptowalut, głównie krótkie pozycje przymusowo zamknięte w futures (Binance, Bybit, OKX)",
+      "Zakończenie 6-dniowej serii odpływów z US spot Bitcoin ETF – chwilowy powrót popytu instytucjonalnego",
+      "Cienka świąteczna płynność amplifikująca ruch cenowy, jutrzejszy odczyt PCE jako kolejne ryzyko makro"
+    ],
+    "sentiment": "byczy",
+    "sources": [
+      {
+        "title": "Bitcoin Price Struggles Below $46K as Wintermute Warns of Potential Drop Under $40K",
+        "url": "https://news.bitcoin.com/market-updates/bitcoin-price-struggles-below-46k-wintermute-warns-potential-drop-under-40k"
+      },
+      {
+        "title": "Bitcoin price tops $47,000 as ETF outflows end and short sellers get squeezed",
+        "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated/"
+      },
+      {
+        "title": "BTC's $47K rebound was short covering, not confirmed accumulation – KuCoin Insight",
+        "url": "https://www.kucoin.com/news/insight/BTC/6b2a100233dda90007d3c315"
+      },
+      {
+        "title": "Bitcoin Price Today, 22 Dec 2026: BTC Dips Below $45K – Admiral Markets",
+        "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-price-today-22-december-2026"
+      },
+      {
+        "title": "Bitcoin at $77,777 by December 31? Manifold Traders Say 1% as BTC Rebounds Past $47,000",
+        "url": "https://shattered.io/bitcoin-77777-end-of-2026-manifold-market-odds/"
+      }
+    ],
+    "forced": false,
+    "model": "claude-sonnet-4-6"
+  },
+  {
     "id": "379a5910b650",
     "asset": "BTC",
     "asset_name": "Bitcoin",
