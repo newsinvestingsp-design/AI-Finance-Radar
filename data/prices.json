@@ -1,9 +1,9 @@
 {
   "assets": {
     "BTC": {
-      "price": 48018.0,
-      "change_1h": -0.1505,
-      "change_24h": -1.1132,
+      "price": 47806.0,
+      "change_1h": -0.2931,
+      "change_24h": -1.4238,
       "high_24h": 49237,
       "low_24h": 47933,
       "currency": "USD",
@@ -11,23 +11,23 @@
       "name": "Bitcoin",
       "symbol": "BTC/USD",
       "threshold": 1.5,
-      "change_since_last_scan": -0.3197,
-      "updated": "2026-12-29T17:51:47+00:00"
+      "change_since_last_scan": -0.4415,
+      "updated": "2026-12-29T18:37:37+00:00"
     },
     "SPX": {
-      "price": 7391.75,
-      "change_1h": -0.0754,
-      "change_24h": -0.3669,
+      "price": 7379.61,
+      "change_1h": -0.1465,
+      "change_24h": -0.5305,
       "prev_close": 7418.97,
       "market_open": true,
-      "quote_time": "2026-12-29T17:50:00+00:00",
+      "quote_time": "2026-12-29T18:35:00+00:00",
       "currency": "USD",
       "source": "Yahoo Finance",
       "name": "S&P 500",
       "symbol": "^GSPC",
       "threshold": 0.8,
-      "change_since_last_scan": -0.0322,
-      "updated": "2026-12-29T17:51:47+00:00"
+      "change_since_last_scan": -0.1642,
+      "updated": "2026-12-29T18:37:37+00:00"
     }
   },
   "history": {
@@ -1191,6 +1191,10 @@
       {
         "t": "2026-12-29T17:51:47+00:00",
         "price": 48018.0
+      },
+      {
+        "t": "2026-12-29T18:37:37+00:00",
+        "price": 47806.0
       }
     ],
     "SPX": [
@@ -2353,10 +2357,14 @@
       {
         "t": "2026-12-29T17:51:47+00:00",
         "price": 7391.75
+      },
+      {
+        "t": "2026-12-29T18:37:37+00:00",
+        "price": 7379.61
       }
     ]
   },
-  "last_scan": "2026-12-29T17:51:47+00:00",
+  "last_scan": "2026-12-29T18:37:37+00:00",
   "status": "ok",
   "errors": [],
   "scan_interval_minutes": 15
