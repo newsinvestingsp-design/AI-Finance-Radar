@@ -1,9 +1,9 @@
 {
   "assets": {
     "BTC": {
-      "price": 48217.0,
+      "price": 48065.0,
       "change_1h": 0.3425,
-      "change_24h": -0.7191,
+      "change_24h": -1.3385,
       "high_24h": 49237,
       "low_24h": 47720,
       "currency": "USD",
@@ -11,8 +11,8 @@
       "name": "Bitcoin",
       "symbol": "BTC/USD",
       "threshold": 1.5,
-      "change_since_last_scan": 0.4584,
-      "updated": "2026-12-29T22:26:19+00:00"
+      "change_since_last_scan": -0.3152,
+      "updated": "2026-12-29T22:59:43+00:00"
     },
     "SPX": {
       "price": 7393.38,
@@ -27,7 +27,7 @@
       "symbol": "^GSPC",
       "threshold": 0.8,
       "change_since_last_scan": 0.0,
-      "updated": "2026-12-29T22:26:19+00:00"
+      "updated": "2026-12-29T22:59:43+00:00"
     }
   },
   "history": {
@@ -1215,6 +1215,10 @@
       {
         "t": "2026-12-29T22:26:19+00:00",
         "price": 48217.0
+      },
+      {
+        "t": "2026-12-29T22:59:43+00:00",
+        "price": 48065.0
       }
     ],
     "SPX": [
@@ -2401,10 +2405,14 @@
       {
         "t": "2026-12-29T22:26:19+00:00",
         "price": 7393.38
+      },
+      {
+        "t": "2026-12-29T22:59:43+00:00",
+        "price": 7393.38
       }
     ]
   },
-  "last_scan": "2026-12-29T22:26:19+00:00",
+  "last_scan": "2026-12-29T22:59:43+00:00",
   "status": "ok",
   "errors": [],
   "scan_interval_minutes": 15
